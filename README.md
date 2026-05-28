@@ -1,6 +1,6 @@
-# Logging & Reporting
+# MCP Logging & Reporting
 
-Claude AI với MongoDB integration - tool use demo.
+MCP Server với Progress Tracking & Logging demo.
 
 ## Cài đặt
 ```bash
@@ -9,8 +9,10 @@ npm install
 
 ## Chạy
 ```bash
-tsx test-agent-db.ts
+npx @modelcontextprotocol/inspector tsx src/index.ts (test bằng Inspector)
+
+npx tsx test-agent-db.ts (test bằng api key)
 ```
 
 ## Yêu cầu
-- File `.env` với `ANTHROPIC_API_KEY` và `MONGODB_URI`
+- File `.env` với `MONGODB_URI`
